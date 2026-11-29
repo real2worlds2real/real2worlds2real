@@ -20,6 +20,10 @@ Center the blue cup over the white cup and release it. Both cups have hollow col
 
 To build from your own capture, follow the [reconstruction workflow](../end_to_end/docs/reconstruction.md).
 
+## Titanic film scenes
+
+Follow the necklace from the bow of the liner to the robot's hand and the seabed. The example includes editable scenes, CPU gas simulation, PhysX trajectories, water-entry data and the six shots of the film. [Watch the demo and reproduce the scenes](titanic/README.md).
+
 ## Asset credits
 
 The Real2Worlds2Real team created the models, textures and rendered previews. The team has permission to distribute the product-label artwork visible on the diffuser with these examples.
