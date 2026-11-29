@@ -6,6 +6,8 @@ A liner makes way at sunset. On the bow, Rose hands the Heart of the Ocean to a 
 
 [Watch the 28-second film (MP4, silent)](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v27.1/Titanic_Demo_Silent.mp4) · [Download the complete reproduction kit](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v27.1/Real2Worlds2Real_Titanic_Reproduction_Kit_Smoke.zip) · [Production notes and credits in the release](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v27.1)
 
+[Run the companion Isaac physics tasks for the bow embrace, the necklace handoff and the ship wake](isaac-tasks/README.md)
+
 ## Build the scenes
 
 Install **Python 3.10+** and **Blender 4.5 LTS**. Put `blender` on your PATH, or pass `--blender "/path/to/blender"`. In a checkout of Real2Worlds2Real, run
