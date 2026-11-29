@@ -2,13 +2,23 @@
 
 A liner makes way at sunset. On the bow, Rose hands the Heart of the Ocean to a Dexmate robot. The camera follows the pendant as it breaks the surface, pulls the chain underwater and reaches the seabed.
 
-[![Six frames from the demo, from the liner to the seabed](storyboard.jpg)](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v27.1/Titanic_Demo_Silent.mp4)
+## Final film · v31
 
-[Watch the 28-second film (MP4, silent)](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v27.1/Titanic_Demo_Silent.mp4) · [Download the complete reproduction kit](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v27.1/Real2Worlds2Real_Titanic_Reproduction_Kit_Smoke.zip) · [Production notes and credits in the release](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v27.1)
+[<img src="continuous/cover.jpg" width="265" alt="Rose and Jack at the bow at sunset">](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v31/Titanic_Continuous_Silent.mp4)
+
+[Watch the 28-second film (MP4, silent)](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v31/Titanic_Continuous_Silent.mp4) · [Reproduce the film and revised shots](continuous/README.md) · [Download the v31 assets](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v31/Titanic_Continuous_Assets.zip)
+
+The camera follows the pendant through first seabed contact in a single move. With Python 3.10+ and FFmpeg/ffprobe 6.1+, run this from the repository root to rebuild the 677-frame silent picture. The launcher checks each decoded frame and timestamp.
+
+```sh
+python examples/titanic/run.py continuous film
+```
 
 [Run the companion Isaac physics tasks for the bow embrace, the necklace handoff and the ship wake](isaac-tasks/README.md)
 
-## Build the scenes
+## Build the base scenes · v27.1
+
+The original release supplies the base scenes used by v31. Its `scenes`, `assets`, `film` and `verify` commands remain available. [Original v27.1 film, scene assets and credits](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v27.1)
 
 Install **Python 3.10+** and **Blender 4.5 LTS**. Put `blender` on your PATH, or pass `--blender "/path/to/blender"`. In a checkout of Real2Worlds2Real, run
 

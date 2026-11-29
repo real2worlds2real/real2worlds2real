@@ -76,7 +76,11 @@ def install(archive):
 
 
 def main():
+    if sys.argv[1:2] == ["continuous"]:
+        subprocess.run([sys.executable, str(HERE / "continuous/run.py"), *sys.argv[2:]], check=True)
+        return
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.epilog = "For the updated handoff and continuous-camera edition, run this script with 'continuous --help'."
     parser.add_argument("action", nargs="?", choices=("scenes", "film", "verify", "assets"), default="scenes")
     parser.add_argument("--kit", type=Path, help="Use the official ZIP already downloaded to disk")
     parser.add_argument("--output", type=Path, help="New output directory (scenes) or MP4 (film)")
