@@ -58,7 +58,7 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
 
 ### Titanic with Astra
 
-<video src="https://github.com/user-attachments/assets/8405ddbb-ed0b-4a92-9da5-9bdc3044231c" controls width="360"></video>
+<video src="https://github.com/user-attachments/assets/041337f3-4748-4678-96a2-1a94f5137295" controls width="360"></video>
 
 A 28-second cinematic reconstruction combining recorded PhysX dynamics with Blender Cycles rendering.
 
