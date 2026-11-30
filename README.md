@@ -56,6 +56,14 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
   </tr>
 </table>
 
+### Titanic with Astra
+
+<video src="https://github.com/user-attachments/assets/8405ddbb-ed0b-4a92-9da5-9bdc3044231c" controls width="360"></video>
+
+A 28-second cinematic reconstruction combining recorded PhysX dynamics with Blender Cycles rendering.
+
+[Code and reproduction](examples/titanic/README.md) · [Download the silent film](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v31/Titanic_Continuous_Silent.mp4) · [Scene assets](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v31)
+
 ## Public interfaces
 
 | Component | Python package | Command |
