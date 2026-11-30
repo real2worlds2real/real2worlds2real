@@ -60,7 +60,7 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
 
 <video src="https://github.com/user-attachments/assets/041337f3-4748-4678-96a2-1a94f5137295" controls width="360"></video>
 
-A 28-second cinematic reconstruction combining recorded PhysX dynamics with Blender Cycles rendering.
+A 28-second silent film combining recorded PhysX dynamics with Blender Cycles rendering.
 
 [Code and reproduction](examples/titanic/README.md) · [Download the silent film](https://github.com/real2worlds2real/real2worlds2real/releases/download/titanic-v31/Titanic_Continuous_Silent.mp4) · [Scene assets](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v31)
 
