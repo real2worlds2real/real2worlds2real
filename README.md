@@ -24,7 +24,7 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
 
 <a href="https://real2worlds2real.github.io/community/wechat-group.jpg"><img src="https://real2worlds2real.github.io/community/wechat-group.jpg" alt="微信扫码加入 Real2Worlds2Real 中文交流群 · Chinese WeChat group QR code" width="300"></a>
 
-[入群帮助 · WeChat help](https://real2worlds2real.github.io/community/) · [Questions and bug reports on GitHub](https://github.com/real2worlds2real/real2worlds2real/issues)
+[Questions and bug reports on GitHub](https://github.com/real2worlds2real/real2worlds2real/issues)
 
 ## Demos
 
