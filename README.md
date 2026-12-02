@@ -18,6 +18,14 @@ Simulation success is intermediate evidence; real validation is run and reported
 
 Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstruction.md). One `astra-e2e` run can use calibrated cameras and poses, individual object workers, native physics checks and scene assembly. Choose an object, scene or policy handover as the goal.
 
+## Community
+
+**微信扫码加入 Real2Worlds2Real 中文交流群**，一起交流机器人仿真、分享作品和 Demo 复现经验。
+
+<a href="https://real2worlds2real.github.io/community/wechat-group.jpg"><img src="https://real2worlds2real.github.io/community/wechat-group.jpg" alt="微信扫码加入 Real2Worlds2Real 中文交流群 · Chinese WeChat group QR code" width="300"></a>
+
+[入群帮助 · WeChat help](https://real2worlds2real.github.io/community/) · [Questions and bug reports on GitHub](https://github.com/real2worlds2real/real2worlds2real/issues)
+
 ## Demos
 
 ### Real Robot
@@ -63,11 +71,6 @@ https://github.com/user-attachments/assets/218690b9-adc9-46f0-992f-e9bffdcf8bd0
 A 28-second film with music, combining recorded PhysX dynamics with Blender Cycles rendering.
 
 [Code and reproduction](examples/titanic/README.md) · [Download the film with music](https://github.com/user-attachments/assets/218690b9-adc9-46f0-992f-e9bffdcf8bd0) · [Scene assets](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v31)
-
-## Community
-
-[加入中文微信群 · Join our Chinese-language WeChat group](https://real2worlds2real.github.io/community/) to share your simulations, get help reproducing a demo, or suggest the next scene for Astra.
-For questions and bug reports in English or Chinese, [open a GitHub issue](https://github.com/real2worlds2real/real2worlds2real/issues).
 
 ## Public interfaces
 
