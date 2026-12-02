@@ -20,9 +20,16 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
 
 ## Community
 
-**微信扫码加入 Real2Worlds2Real 中文交流群**，一起交流机器人仿真、分享作品和 Demo 复现经验。
-
-<a href="https://real2worlds2real.github.io/community/wechat-group.jpg"><img src="https://real2worlds2real.github.io/community/wechat-group.jpg" alt="微信扫码加入 Real2Worlds2Real 中文交流群 · Chinese WeChat group QR code" width="300"></a>
+<table>
+  <tr>
+    <th scope="col">微信 · 中文交流</th>
+    <th scope="col"><a href="https://discord.gg/VKF5FUGkP">Discord · English discussion</a></th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://real2worlds2real.github.io/community/wechat-group.jpg"><img src="https://real2worlds2real.github.io/community/wechat-group.jpg" alt="微信扫码加入 Real2Worlds2Real 中文交流群" width="300"></a></td>
+    <td align="center"><a href="https://discord.gg/VKF5FUGkP"><img src=".github/assets/discord-invite.jpg" alt="Scan to join the Real2Worlds2Real Discord for English discussion" width="300"></a></td>
+  </tr>
+</table>
 
 [Questions and bug reports on GitHub](https://github.com/real2worlds2real/real2worlds2real/issues)
 
