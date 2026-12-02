@@ -64,6 +64,11 @@ A 28-second film with music, combining recorded PhysX dynamics with Blender Cycl
 
 [Code and reproduction](examples/titanic/README.md) · [Download the film with music](https://github.com/user-attachments/assets/218690b9-adc9-46f0-992f-e9bffdcf8bd0) · [Scene assets](https://github.com/real2worlds2real/real2worlds2real/releases/tag/titanic-v31)
 
+## Community
+
+[加入中文微信群 · Join our Chinese-language WeChat group](https://real2worlds2real.github.io/community/) to share your simulations, get help reproducing a demo, or suggest the next scene for Astra.
+For questions and bug reports in English or Chinese, [open a GitHub issue](https://github.com/real2worlds2real/real2worlds2real/issues).
+
 ## Public interfaces
 
 | Component | Python package | Command |
