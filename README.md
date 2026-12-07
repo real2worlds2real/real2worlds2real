@@ -28,6 +28,7 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
   <tr>
     <td align="center">
       <a href=".github/assets/wechat-maintainer.jpg"><img src=".github/assets/wechat-maintainer.jpg" alt="Scan to add a project maintainer on WeChat and request a group invitation" width="300"></a>
+      <p>微信群已达 200 人，欢迎扫码添加项目主创微信。<br>添加时请备注 <code>Real2Worlds2Real</code>，我们会邀请你加入交流群。</p>
       <p>Our WeChat group has reached 200 members.<br>Scan to add a project maintainer, and mention <code>Real2Worlds2Real</code> in your friend request for a group invitation.</p>
     </td>
     <td align="center"><a href="https://discord.gg/VKF5FUGkP"><img src=".github/assets/discord-invite.jpg" alt="Scan to join the Real2Worlds2Real Discord for English discussion" width="300"></a></td>
