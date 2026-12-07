@@ -22,8 +22,8 @@ Start a reconstruction with the [agent module workflow](end_to_end/docs/reconstr
 
 <table>
   <tr>
-    <th scope="col">微信 · 中文交流</th>
-    <th scope="col"><a href="https://discord.gg/VKF5FUGkP">Discord · English discussion</a></th>
+    <th scope="col" width="50%">微信 · 中文交流</th>
+    <th scope="col" width="50%"><a href="https://discord.gg/VKF5FUGkP">Discord · English discussion</a></th>
   </tr>
   <tr>
     <td align="center">
