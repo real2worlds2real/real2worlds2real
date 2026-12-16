@@ -85,11 +85,12 @@ A 28-second film with music, combining recorded PhysX dynamics with Blender Cycl
 
 ### Naiwa
 
-[comment]: <> ([Play with Naiwa in 3D]&#40;https://real2worlds2real.github.io/naiwa/&#41;. Tap its belly to make it laugh, or drag a cheek and let go to watch it spring back.)
 <p align="center">
   <a href="https://real2worlds2real.github.io/naiwa/">
-    <img src=".github/assets/naiwa.gif" width="320" alt="Naiwa">
-    <br>
+    <img src=".github/assets/naiwa.webp" width="320" alt="Naiwa">
+  </a>
+  <br>
+  <a href="https://real2worlds2real.github.io/naiwa/">
     <b>👉 Click to play with Naiwa in 3D!</b>
   </a>
 </p>
